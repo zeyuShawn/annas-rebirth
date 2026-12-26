@@ -2,7 +2,7 @@
 
 ## 历史档案分类目录
 
-本轮通过 Reddit 社区发现线索，并查核机构官方访问说明，累计收录 25 个分类档案馆藏入口。公共馆藏不等于每件资料均可免费下载；以单件权利和开放条件为准。
+本轮通过 Reddit 社区发现线索，并查核机构官方访问说明，累计收录 28 个分类档案馆藏入口。公共馆藏不等于每件资料均可免费下载；以单件权利和开放条件为准。
 
 ### 历史报刊
 
@@ -14,6 +14,9 @@
 | [Papers Past](https://paperspast.natlib.govt.nz/) | 免费 | 新西兰报纸、杂志、书信；逐件版权 | [许可／下载条件](https://paperspast.natlib.govt.nz/help/using-papers-past-material) |
 | [ANNO – Austrian Newspapers Online](https://anno.onb.ac.at/) | 免费／高分辨率复制付费 | 奥地利历史报纸及期刊；PDF 下载按馆藏条件 | [许可／下载条件](https://anno.onb.ac.at/node/11) |
 | [digiPress – Bavarian State Library](https://digipress.digitale-sammlungen.de/) | 免费在线馆藏／按需复制付费 | 德语历史报刊扫描及全文检索；已数字化的公版资料按许可下载 | [许可／下载条件](https://www.bsb-muenchen.de/ueber-uns/article/staatsbibliothek-digital-zahlreiche-online-services-fuer-nutzerinnen-und-nutzer-3566/) |
+| [Historic Oregon Newspapers](https://oregonnews.uoregon.edu/) | 免费（逐件许可） | 俄勒冈州历史报纸；PDF、JP2、OCR；再利用核对单件权利 | [许可／下载条件](https://oregonnews.uoregon.edu/help/) |
+| [Georgia Historic Newspapers](https://gahistoricnewspapers.galileo.usg.edu/) | 免费（逐件许可） | 佐治亚州历史报纸；PDF、JP2、OCR；出版或商业使用核对许可 | [许可／下载条件](https://gahistoricnewspapers.galileo.usg.edu/help/) |
+| [DIGAR Estonian Articles](https://dea.digar.ee/?l=en) | 免费开放部分／部分馆内访问 | 爱沙尼亚历史报刊；开放期次 PDF、OCR；部分受限于授权工作站 | [许可／下载条件](https://dea.digar.ee/?a=p&l=en&p=about) |
 
 ### 地图与地理
 

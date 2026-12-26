@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "urls": [
     "https://www.gutenberg.org/",
     "https://librivox.org/",
@@ -52,12 +52,14 @@
     "https://anno.onb.ac.at/",
     "https://digipress.digitale-sammlungen.de/",
     "https://maps.nls.uk/",
-    "https://lil.law.harvard.edu/epa-archive-mirror/"
+    "https://lil.law.harvard.edu/epa-archive-mirror/",
+    "https://oregonnews.uoregon.edu/",
+    "https://gahistoricnewspapers.galileo.usg.edu/",
+    "https://dea.digar.ee/?l=en"
   ],
   "added_urls": [
-    "https://anno.onb.ac.at/",
-    "https://digipress.digitale-sammlungen.de/",
-    "https://maps.nls.uk/",
-    "https://lil.law.harvard.edu/epa-archive-mirror/"
+    "https://oregonnews.uoregon.edu/",
+    "https://gahistoricnewspapers.galileo.usg.edu/",
+    "https://dea.digar.ee/?l=en"
   ]
 }
