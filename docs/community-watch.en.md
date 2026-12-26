@@ -8,6 +8,20 @@ Check hot and new threads and substantive comments daily, deduplicating repeated
 
 <!-- COMMUNITY_WATCH:START -->
 
+### Daily watch · 2026-12-27 (Beijing time)
+
+**Newly catalogued resources (existing collections, not new launches):** [r/Genealogy's March 3, 2026 newspaper discussion](https://www.reddit.com/r/Genealogy/comments/1rj9rqr/any_place_to_read_free_news_archives/) and [August 25, 2024 state newspaper leads](https://www.reddit.com/r/Genealogy/comments/1f0njhw) pointed to Oregon and Georgia; an [April 22, 2025 European newspaper discussion](https://www.reddit.com/r/Genealogy/comments/1k5hv3e) led to Estonia's DIGAR. Verified [Oregon PDF / JP2 access](https://oregonnews.uoregon.edu/help/), [Georgia PDF / JP2 access](https://gahistoricnewspapers.galileo.usg.edu/help/) and [DIGAR issue-specific access terms](https://dea.digar.ee/?a=p&l=en&p=about). Three historic newspaper resources are newly catalogued. Rights vary by item and some DIGAR content requires an authorized on-site workstation; check reuse permissions.
+
+**Digital preservation:** The Library of Congress [December 26 exhibition calendar](https://www.loc.gov/events/?all=true&c=50) includes a display of the replica synthetic DNA storage device. Its [official July explanation](https://blogs.loc.gov/loc/2026/07/americas-time-capsule-for-2276/) describes encoding selected digitized collection materials in a time capsule intended to be opened in 2276. This is an exhibition of an existing experiment, not a new open collection or proof of successful 250-year retrieval.
+
+**Designated Reddit communities:** a December 25 preservation-progress discussion in r/Annas_Archive received comments on December 26 expressing appreciation and discussing long-term preservation and coverage. These community claims do not establish preservation coverage or restoration of the original service; download links are omitted. Another discussion raised concerns about impersonation and sign-in requirements. No independently verifiable new lawful open-collection development surfaced in r/Piracy or r/trackers. Hot indexes lagged roughly two to six days and new listings about a week or more; incomplete indexing is not evidence of no new posts. No open repository Issues were found during this check.
+
+<!-- COMMUNITY_WATCH:END -->
+
+**Also watch:** source reports in [repository Issues](https://github.com/zeyuShawn/after-anna/issues) and official notices from libraries and open collections. Omit private invitations, unverified mirrors, and download links.
+
+## Previous observations
+
 ### Daily watch · 2026-12-26 (Beijing time)
 
 **Newly catalogued resources (not new launches today):** older [r/Genealogy discussion of European newspapers](https://www.reddit.com/r/Genealogy/comments/zetzpi) and [r/OSmaps discussion](https://www.reddit.com/r/OSmaps/comments/1q13j22) led to ANNO, digiPress and National Library of Scotland historical maps. Discussions are discovery leads, not rights evidence; checked the [Austrian National Library PDF guide](https://anno.onb.ac.at/node/11), [Bavarian State Library digitized PDF access](https://www.bsb-muenchen.de/ueber-uns/article/staatsbibliothek-digital-zahlreiche-online-services-fuer-nutzerinnen-und-nutzer-3566/) and [NLS copyright guidance](https://www.nls.uk/tools-for-research/copyright/). High-resolution reproduction and reuse may require permission or fees.
@@ -17,12 +31,6 @@ Check hot and new threads and substantive comments daily, deduplicating repeated
 **Official collection story:** The [Library of Congress manuscript blog on December 24](https://blogs.loc.gov/manuscripts/2026/12/a-polar-explorers-daughter-sends-a-message-to-santa-claus/) uses the papers of Robert Inglis Jr. to describe a family communication during a 1937 Arctic expedition. This is a research lead in existing collections, not a new digitization announcement.
 
 **Designated Reddit communities:** checked the hot and new indexes of r/Annas_Archive, r/Piracy and r/trackers. The first still showed earlier impersonation concerns and discussion of academic access needs; no meaningful new public-collection or lawful preservation development was independently verified in the latter two. Public indexing lagged (hot listings by about 1–5 days and new listings by 6 or more days). Incomplete coverage does not establish an absence of new posts, and no verifiable original service restoration announcement surfaced.
-
-<!-- COMMUNITY_WATCH:END -->
-
-**Also watch:** source reports in [repository Issues](https://github.com/zeyuShawn/after-anna/issues) and official notices from libraries and open collections. Omit private invitations, unverified mirrors, and download links.
-
-## Previous observations
 
 ### 2026-12-25 · Project transition (Beijing time)
 

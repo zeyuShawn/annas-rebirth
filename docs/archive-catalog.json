@@ -273,5 +273,38 @@
     "format": "2026年10–12月采集的美国环保署历史网页、PDF、图像与数据集，可搜索下载",
     "format_en": "US EPA historical webpages, PDFs, images and datasets captured Oct–Dec 2026; search and download",
     "evidence": "https://lil.law.harvard.edu/blog/2026/12/11/announcing-the-epa-archive-mirror/"
+  },
+  {
+    "category": "历史报刊",
+    "category_en": "Historic newspapers",
+    "name": "Historic Oregon Newspapers",
+    "url": "https://oregonnews.uoregon.edu/",
+    "fee": "免费（逐件许可）",
+    "fee_en": "Free, item rights",
+    "format": "俄勒冈州历史报纸；PDF、JP2、OCR；再利用核对单件权利",
+    "format_en": "Oregon historic newspapers; PDF, JP2 and OCR; check individual reuse rights",
+    "evidence": "https://oregonnews.uoregon.edu/help/"
+  },
+  {
+    "category": "历史报刊",
+    "category_en": "Historic newspapers",
+    "name": "Georgia Historic Newspapers",
+    "url": "https://gahistoricnewspapers.galileo.usg.edu/",
+    "fee": "免费（逐件许可）",
+    "fee_en": "Free, item rights",
+    "format": "佐治亚州历史报纸；PDF、JP2、OCR；出版或商业使用核对许可",
+    "format_en": "Georgia historic newspapers; PDF, JP2 and OCR; check publication or commercial-use permissions",
+    "evidence": "https://gahistoricnewspapers.galileo.usg.edu/help/"
+  },
+  {
+    "category": "历史报刊",
+    "category_en": "Historic newspapers",
+    "name": "DIGAR Estonian Articles",
+    "url": "https://dea.digar.ee/?l=en",
+    "fee": "免费开放部分／部分馆内访问",
+    "fee_en": "Free open items / restricted on-site access",
+    "format": "爱沙尼亚历史报刊；开放期次 PDF、OCR；部分受限于授权工作站",
+    "format_en": "Estonian historic newspapers and periodicals; PDF and OCR for open issues; some restricted to authorized workstations",
+    "evidence": "https://dea.digar.ee/?a=p&l=en&p=about"
   }
 ]

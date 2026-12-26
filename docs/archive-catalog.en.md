@@ -2,7 +2,7 @@
 
 ## Historical archives by category
 
-25 collection entrances identified through community research and institutional access documentation. Public does not mean every item is freely downloadable; use item-specific rights and access terms.
+28 collection entrances identified through community research and institutional access documentation. Public does not mean every item is freely downloadable; use item-specific rights and access terms.
 
 ### Historic newspapers
 
@@ -14,6 +14,9 @@
 | [Papers Past](https://paperspast.natlib.govt.nz/) | Free | New Zealand newspapers, magazines and letters; item rights vary | [Access policy](https://paperspast.natlib.govt.nz/help/using-papers-past-material) |
 | [ANNO – Austrian Newspapers Online](https://anno.onb.ac.at/) | Free / paid high-resolution copies | Austrian historical newspapers and journals; PDF downloads subject to item rights | [Access policy](https://anno.onb.ac.at/node/11) |
 | [digiPress – Bavarian State Library](https://digipress.digitale-sammlungen.de/) | Free online holdings / paid reproduction on demand | German-language historical newspapers, scans and full-text search; downloads subject to item rights | [Access policy](https://www.bsb-muenchen.de/ueber-uns/article/staatsbibliothek-digital-zahlreiche-online-services-fuer-nutzerinnen-und-nutzer-3566/) |
+| [Historic Oregon Newspapers](https://oregonnews.uoregon.edu/) | Free, item rights | Oregon historic newspapers; PDF, JP2 and OCR; check individual reuse rights | [Access policy](https://oregonnews.uoregon.edu/help/) |
+| [Georgia Historic Newspapers](https://gahistoricnewspapers.galileo.usg.edu/) | Free, item rights | Georgia historic newspapers; PDF, JP2 and OCR; check publication or commercial-use permissions | [Access policy](https://gahistoricnewspapers.galileo.usg.edu/help/) |
+| [DIGAR Estonian Articles](https://dea.digar.ee/?l=en) | Free open items / restricted on-site access | Estonian historic newspapers and periodicals; PDF and OCR for open issues; some restricted to authorized workstations | [Access policy](https://dea.digar.ee/?a=p&l=en&p=about) |
 
 ### Maps and geography
 
